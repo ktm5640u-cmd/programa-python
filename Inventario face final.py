@@ -10,7 +10,7 @@ inventario = [
     [105, "Cafe", 1, 6]
 ]
 
-# Función para calcular pedido
+
 def calcular_pedido(actual, minimo):
 
     if actual < minimo:
@@ -22,7 +22,7 @@ def calcular_pedido(actual, minimo):
 
 print("LISTA DE PEDIDOS")
 
-# Recorrer artículos
+
 for articulo in inventario:
 
     nombre = articulo[1]
